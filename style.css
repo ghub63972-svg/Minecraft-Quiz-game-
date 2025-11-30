@@ -1,0 +1,111 @@
+body {
+  font-family: 'Minecraftia', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #8e44ad, #ff6ec4);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  flex-direction: column;
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}
+
+#main-title {
+  font-family: 'Minecraftia', sans-serif;
+  font-size: 32px;
+  font-weight: bold;
+  background: linear-gradient(-45deg, blue, violet, blue);
+  background-size: 400% 400%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientFlow 4s ease infinite;
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+@keyframes gradientFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+#login-screen,
+#menu-screen,
+#quiz-screen,
+#result-screen,
+#leaderboard-screen {
+  width: 90%;
+  max-width: 400px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+input[type="text"] {
+  padding: 10px;
+  width: 80%;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: 'Minecraftia', sans-serif;
+}
+
+button {
+  background-color: #5c2c90; /* Obsidian purple block */
+  color: #fff;
+  border: 4px solid #2e144e; /* Darker border for blocky look */
+  padding: 12px 24px;
+  font-size: 18px;
+  margin: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: 'Minecraftia', sans-serif;
+  box-shadow: 0 4px #2e144e;
+  text-transform: uppercase;
+  transition: all 0.1s ease-in-out;
+  letter-spacing: 1px;
+}
+
+button:hover {
+  background-color: #7a3bb0;
+  box-shadow: 0 2px #2e144e;
+  transform: translateY(2px);
+}
+
+#answers button {
+  display: block;
+  margin: 10px auto;
+  width: 80%;
+}
+
+#leaderboard-screen table {
+  width: 100%;
+  margin-top: 10px;
+  border-collapse: collapse;
+}
+
+#leaderboard-screen th,
+#leaderboard-screen td {
+  padding: 8px;
+  border: 1px solid white;
+  text-align: center;
+}
+
+#leaderboard-screen tr:nth-child(even) {
+  background-color: rgba(255, 255, 255, 0.1);
+}

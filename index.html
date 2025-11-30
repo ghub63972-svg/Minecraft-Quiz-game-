@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Minecraft Quiz Game</title>
+  <link href="https://fonts.cdnfonts.com/css/minecraftia" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Animated Gradient Minecraft Title -->
+  <h1 id="main-title">MINECRAFT QUIZ GAME</h1>
+
+  <!-- Login Screen -->
+  <div id="login-screen">
+    <input type="text" id="username" placeholder="Enter your name" />
+    <button onclick="login()">Start Game</button>
+  </div>
+
+  <!-- Menu Screen -->
+  <div id="menu-screen" class="hidden">
+    <h2>Welcome, <span id="player-name"></span>!</h2>
+    <h3>Select Difficulty</h3>
+    <button onclick="startGame('easy')">Easy</button>
+    <button onclick="startGame('medium')">Medium</button>
+    <button onclick="startGame('hard')">Hard</button>
+    <button onclick="showLeaderboard()">Leaderboard</button>
+  </div>
+
+  <!-- Quiz Screen -->
+  <div id="quiz-screen" class="hidden">
+    <h2 id="difficulty-title"></h2>
+    <div id="question-container">
+      <p id="question"></p>
+      <div id="answers"></div>
+    </div>
+    <p id="progress"></p>
+  </div>
+
+  <!-- Result Screen -->
+  <div id="result-screen" class="hidden">
+    <h2>Game Over!</h2>
+    <p id="score-display"></p>
+    <button onclick="goToMenu()">Back to Menu</button>
+    <button onclick="showLeaderboard()">View Leaderboard</button>
+  </div>
+
+  <!-- Leaderboard Screen -->
+  <div id="leaderboard-screen" class="hidden">
+    <h2>Leaderboard</h2>
+    <table id="leaderboard">
+      <thead>
+        <tr>
+          <th>Player</th>
+          <th>Score</th>
+          <th>Difficulty</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <button onclick="goToMenu()">Back to Menu</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
